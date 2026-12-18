@@ -2,6 +2,8 @@
 
 Instant vintage vibe – bitcrushing, tape saturation and vinyl noise in one lean plugin.
 
+<img src="docs/screenshot.webp" alt="LOFI Maker Pro plugin window" width="640">
+
 Free VST3 effect for Windows by [n-f.pro](https://n-f.pro/tools/lofi-maker-pro/). Requirements: Windows 10 or later; 64-bit DAW with VST3 support; At least 4 GB RAM.
 
 ## Download
